@@ -1,7 +1,7 @@
 {
   "dealership": "Norden Volkswagen",
-  "generated_at": "2026-12-11T01:54:54",
-  "vehicle_count": 168,
+  "generated_at": "2026-12-11T02:00:27",
+  "vehicle_count": 167,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1130,24 +1130,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Volkswagen Jetta **IN STOCK** TRENDLINE | PYRITE SILVERin Edmonton",
-      "vin": "3VWCW7BU7TM007482",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/new/7d7359708e26.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta **IN STOCK** TRENDLINE",
-      "condition": "new"
-    },
-    {
-      "name": "New 2026 Volkswagen Jetta **IN STOCK** TRENDLINE | PYRITE SILVERin Edmonton",
-      "vin": "3VWCW7BU7TM007482",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/new/0dcdbe6fdc03.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta **IN STOCK** TRENDLINE",
-      "condition": "new"
-    },
-    {
       "name": "New 2026 Volkswagen Jetta **IN STOCK** TRENDLINE | PYRITE SILVER | DEMOin Edmonton",
       "vin": "3VWCW7BU8TM068355",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/new/406a689b4710.html",
@@ -1481,12 +1463,12 @@
       "condition": "new"
     },
     {
-      "name": "New 2027 Volkswagen Taos COMFORTLINE | PYRIT SILVERin Edmonton",
+      "name": "New 2027 Volkswagen Taos **IN STOCK** COMFORTLINE | PYRITE SILVERin Edmonton",
       "vin": "3VVUD7B29VM032089",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/new/3f2c63ae4f52.html",
       "year": 2027,
       "make": "Volkswagen",
-      "model": "Taos",
+      "model": "Taos **IN STOCK** COMFORTLINE",
       "condition": "new"
     },
     {
@@ -1496,6 +1478,15 @@
       "year": 2027,
       "make": "Volkswagen",
       "model": "Taos",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos **IN STOCK** COMFORTLINE | SUNROOF PACKAGE | CORNFLOWER BLUEin Edmonton",
+      "vin": "3VVVD7B22VM031788",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/new/14f2f673d87f.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos **IN STOCK** COMFORTLINE",
       "condition": "new"
     }
   ]
