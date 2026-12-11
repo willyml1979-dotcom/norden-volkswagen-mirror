@@ -1,18 +1,10 @@
 {
   "dealership": "Norden Volkswagen",
-  "generated_at": "2026-12-10T06:08:13",
-  "vehicle_count": 169,
+  "generated_at": "2026-12-11T01:54:54",
+  "vehicle_count": 168,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Honda Civic Sedan 2008 for salein Edmonton",
-      "vin": "2HGFA15598H027904",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/a42ad505e797.html",
-      "condition": "used",
-      "price": 9900.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "Ford Explorer 2012 for salein Edmonton",
       "vin": "1FMHK8F87CGA02523",
@@ -26,7 +18,7 @@
       "vin": "1G1PC5SBXF7186365",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/5ff3ca53549c.html",
       "condition": "used",
-      "price": 11400.0,
+      "price": 9800.0,
       "price_currency": "CAD"
     },
     {
@@ -334,11 +326,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Tiguan 2021 for salein Edmonton",
+      "vin": "3VV2B7AX4MM036852",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/21ac2ad8f30c.html",
+      "condition": "used",
+      "price": 16900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "BMW 5 Series 2022 for salein Edmonton",
       "vin": "WBA73BJ07NCK26622",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/22b3e88a7818.html",
       "condition": "used",
       "price": 45900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Tahoe 2022 for salein Edmonton",
+      "vin": "1GNSKRKT1NR344221",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/ed62005a6c54.html",
+      "condition": "used",
+      "price": 62900.0,
       "price_currency": "CAD"
     },
     {
@@ -366,6 +374,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Atlas 2022 for salein Edmonton",
+      "vin": "1V2FR2CA8NC517812",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/915a153c43ec.html",
+      "condition": "used",
+      "price": 28900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Jetta GLI 2022 for salein Edmonton",
       "vin": "3VW2T7BU4NM015434",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/3f0a4daee6d1.html",
@@ -374,11 +390,43 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Taos 2022 for salein Edmonton",
+      "vin": "3VVCX7B20NM041038",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/f0c601313295.html",
+      "condition": "used",
+      "price": 19250.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2022 for salein Edmonton",
+      "vin": "3VV2B7AX8NM096912",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/c2ebb2927dc5.html",
+      "condition": "used",
+      "price": 22900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Audi Q3 2023 for salein Edmonton",
       "vin": "WA1FECF33P1062439",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/f9792f855b11.html",
       "condition": "used",
       "price": 29900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q5 2023 for salein Edmonton",
+      "vin": "WA1EAAFY8P2007065",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/40716d7c42ca.html",
+      "condition": "used",
+      "price": 29900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi SQ5 2023 for salein Edmonton",
+      "vin": "WA1A4AFY4P2183259",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/6ba2be88308b.html",
+      "condition": "used",
+      "price": 39400.0,
       "price_currency": "CAD"
     },
     {
@@ -419,6 +467,14 @@
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/f8c8c158b101.html",
       "condition": "used",
       "price": 26900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2023 for salein Edmonton",
+      "vin": "1V2FE2CA7PC202451",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/88ad5671f914.html",
+      "condition": "used",
+      "price": 31900.0,
       "price_currency": "CAD"
     },
     {
@@ -678,17 +734,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2008 Honda Civic Sedan LX | LOW KMSin Edmonton",
-      "vin": "2HGFA15598H027904",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/7c10d594009f.html",
-      "year": 2008,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 9900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2011 Mercedes-Benz M-Class ML 350in Edmonton",
       "vin": "4JGBB8GB5BA678258",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/a7927a293aa9.html",
@@ -696,7 +741,7 @@
       "make": "Mercedes-Benz",
       "model": "M-Class ML 350in Edmonton",
       "condition": "used",
-      "price": 11800.0,
+      "price": 9900.0,
       "price_currency": "CAD"
     },
     {
@@ -718,7 +763,7 @@
       "make": "Chevrolet",
       "model": "Cruze",
       "condition": "used",
-      "price": 11400.0,
+      "price": 9800.0,
       "price_currency": "CAD"
     },
     {
@@ -784,7 +829,7 @@
       "make": "Land",
       "model": "Rover Range Rover Evoque HSE",
       "condition": "used",
-      "price": 16900.0,
+      "price": 16700.0,
       "price_currency": "CAD"
     },
     {
@@ -795,7 +840,7 @@
       "make": "Volkswagen",
       "model": "Tiguan **VW CERTIFIED** WOLFSBURG EDITIONin Edmonton",
       "condition": "used",
-      "price": 15900.0,
+      "price": 14500.0,
       "price_currency": "CAD"
     },
     {
@@ -916,7 +961,7 @@
       "make": "Volkswagen",
       "model": "Jetta **VW CERTIFIED** COMFORTLINE",
       "condition": "used",
-      "price": 19750.0,
+      "price": 18700.0,
       "price_currency": "CAD"
     },
     {
@@ -982,7 +1027,18 @@
       "make": "Volkswagen",
       "model": "Tiguan **VW CERTIFIED** COMFORTLINE",
       "condition": "used",
-      "price": 18700.0,
+      "price": 16900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Volkswagen Tiguan **VW CERTIFIED** COMFORTLINE | SUNROOF PACKAGEin Edmonton",
+      "vin": "3VV2B7AXXMM047158",
+      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/b7dbbcdebb2b.html",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Tiguan **VW CERTIFIED** COMFORTLINE",
+      "condition": "used",
+      "price": 22400.0,
       "price_currency": "CAD"
     },
     {
@@ -997,28 +1053,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Volkswagen Tiguan ",
-      "vin": "3VV2B7AX4MM036852",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/21ac2ad8f30c.html",
-      "year": 2021,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 18700.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Chevrolet Tahoe ",
-      "vin": "1GNSKRKT1NR344221",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/ed62005a6c54.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Tahoe",
-      "condition": "used",
-      "price": 65900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Kia Forte GT-Linein Edmonton",
       "vin": "3KPF34AD7NE457560",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/9ae377a1027c.html",
@@ -1027,17 +1061,6 @@
       "model": "Forte",
       "condition": "used",
       "price": 19900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Volkswagen Atlas ",
-      "vin": "1V2FR2CA8NC517812",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/915a153c43ec.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "used",
-      "price": 32400.0,
       "price_currency": "CAD"
     },
     {
@@ -1063,50 +1086,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Volkswagen Taos ",
-      "vin": "3VVCX7B20NM041038",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/f0c601313295.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 20500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Volkswagen Tiguan ",
-      "vin": "3VV2B7AX8NM096912",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/c2ebb2927dc5.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 24800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Audi Q5 ",
-      "vin": "WA1EAAFY8P2007065",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/40716d7c42ca.html",
-      "year": 2023,
-      "make": "Audi",
-      "model": "Q5",
-      "condition": "used",
-      "price": 32900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Audi SQ5 ",
-      "vin": "WA1A4AFY4P2183259",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/6ba2be88308b.html",
-      "year": 2023,
-      "make": "Audi",
-      "model": "SQ5",
-      "condition": "used",
-      "price": 43400.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Chevrolet Equinox LT | +WINTER TIRES!in Edmonton",
       "vin": "3GNAXKEG8PS215170",
       "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/1df5287d4c1a.html",
@@ -1126,17 +1105,6 @@
       "model": "Elantra",
       "condition": "used",
       "price": 16400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Volkswagen Atlas Cross Sport ",
-      "vin": "1V2FE2CA7PC202451",
-      "url": "https://willyml1979-dotcom.github.io/norden-volkswagen-mirror/used/88ad5671f914.html",
-      "year": 2023,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "used",
-      "price": 34700.0,
       "price_currency": "CAD"
     },
     {
